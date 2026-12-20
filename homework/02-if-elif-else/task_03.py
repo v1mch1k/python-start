@@ -43,3 +43,13 @@
 #     Оставьте заявку, ответим в рабочее время
 
 # Решение
+day = int(input("День недели (1–7): "))
+hour = int(input("Час (0–23): "))
+
+weekday = 1 <= day <= 5
+saturday = day == 6
+
+if (weekday and 9 <= hour <= 17) or (saturday and 10 <= hour <= 14):
+    print("Оператор на связи")
+else:
+    print("Оставьте заявку, ответим в рабочее время")
